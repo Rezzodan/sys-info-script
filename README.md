@@ -90,7 +90,7 @@ sys-info-script/
 ### 🧑‍💻 Author
 
 **Rezzodan**  
-Cybersecurity enthusiast | Linux | Networking | Blue Team
+Bash script that collects users, ports, processes and recent SSH events from a Linux host into one report.
 
 - GitHub: [@Rezzodan](https://github.com/Rezzodan)
 
